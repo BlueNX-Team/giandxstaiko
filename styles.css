@@ -1,0 +1,279 @@
+:root {
+  --bg: #050505;
+  --dark: #0c0c0c;
+  --text: #ffffff;
+  --muted: #aaaaaa;
+  --accent: #00ff9c;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+
+/* NAV */
+
+.nav {
+  position: fixed;
+  width: 100%;
+  top: 0;
+  background: rgba(5,5,5,.95);
+  backdrop-filter: blur(10px);
+  padding: 18px 60px;
+  display: flex;
+  justify-content: space-between;
+  z-index: 1000;
+}
+
+.logo {
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav a {
+  color: white;
+  text-decoration: none;
+  font-size: .9rem;
+}
+
+.nav a:hover {
+  color: var(--accent);
+}
+
+
+/* HERO */
+
+.hero {
+  height: 100vh;
+  background: url("https://images.unsplash.com/photo-1516280440614-37939bbacd81") center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.75);
+}
+
+.hero-content {
+  position: relative;
+  text-align: center;
+  max-width: 800px;
+}
+
+.hero h1 {
+  font-size: 4rem;
+}
+
+.dist {
+  color: var(--accent);
+}
+
+
+/* BOTONES */
+
+.hero-buttons {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.primary {
+  background: var(--accent);
+  color: black;
+}
+
+.secondary {
+  border: 2px solid var(--accent);
+  color: var(--accent);
+}
+
+
+/* SECCIONES */
+
+.section {
+  padding: 110px 12%;
+}
+
+.dark {
+  background: var(--dark);
+}
+
+.section h2 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+
+/* PERFIL Y BIO */
+
+.profile-grid,
+.bio-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: center;
+}
+
+.profile-grid img,
+.bio-grid img {
+  width: 100%;
+  border-radius: 15px;
+}
+
+.info {
+  list-style: none;
+  margin-top: 20px;
+}
+
+.info li {
+  padding: 5px 0;
+}
+
+
+/* PROYECTO */
+
+.project-box {
+  max-width: 800px;
+  margin: auto;
+  background: #111;
+  padding: 40px;
+  border-radius: 15px;
+  border: 1px solid rgba(255,255,255,.05);
+}
+
+.project-box p {
+  margin-bottom: 15px;
+}
+
+.project-box ul {
+  list-style: none;
+  margin: 20px 0;
+}
+
+.project-box li {
+  padding: 6px 0;
+  color: var(--accent);
+}
+
+
+/* CARDS */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+  gap: 25px;
+}
+
+.card {
+  background: #111;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+
+/* CONTACTO */
+
+.contact-links {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.contact-links a {
+  text-decoration: none;
+  color: var(--accent);
+  border: 1px solid var(--accent);
+  padding: 10px 20px;
+  border-radius: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+  background: black;
+  padding: 30px;
+  text-align: center;
+  color: var(--muted);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:900px){
+
+  .profile-grid,
+  .bio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .nav {
+    padding: 15px 25px;
+  }
+
+}
+
+
+.prodcolmenpro {
+    text-align: center;
+    margin-bottom: 2%;
+}
+
+.verified {
+  color: white;
+  background-color: green;
+  padding-top: 5px;
+  padding-bottom: 5px;
+  padding-left: 10px;
+  padding-right: 10px;
+  border-radius: 15px 15px 15px 15px;
+}
+
+.ticketbadge {
+    color: #f6c70e;
+}
